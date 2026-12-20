@@ -1,0 +1,96 @@
+{
+  "id": "02-la-tiendita-de-claude",
+  "orden": 2,
+  "dia": 1,
+  "serie": "Para el dueño de negocio",
+  "titulo": "Le dieron una tiendita a Claude",
+  "portada": [
+    "Le dieron una",
+    "tiendita a Claude."
+  ],
+  "protagonista": "refrigerador pequeño de tiendita en 3D (puerta de vidrio, repisas con latas y botanas) con una canasta de productos encima y una tableta de cobro al lado",
+  "que_busca": "Embudo: la misma IA, suelta, te quiebra la tiendita; con estructura, te la saca adelante",
+  "musica_inicio": 91.0,
+  "pantallas": [
+    {
+      "parte": 1,
+      "voz": "Le dieron una tiendita a Claude para que la manejara él solo. Y la dejó en números rojos.",
+      "visual": "El refrigerador 3D con su puerta de vidrio; las latas de las repisas desaparecen una por una y una aguja de caja registradora cae a la zona negativa.",
+      "textos": []
+    },
+    {
+      "parte": 1,
+      "voz": "No es broma: lo hizo Anthropic, la empresa que lo creó, en su propia oficina, durante un mes.",
+      "visual": "Planta de oficina en 3D vista desde arriba (escritorios, plantas) con la tiendita en una esquina marcada por un foco; hojas de calendario que pasan.",
+      "textos": [
+        "ANTHROPIC",
+        "2025",
+        "1 MES"
+      ]
+    },
+    {
+      "parte": 1,
+      "voz": "Claude decidía qué comprar, a cuánto vender, y le contestaba a los clientes.",
+      "visual": "Mundo blanco. Tres palancas de control en plano técnico, cada una con un icono (carrito de compra, etiqueta de precio, burbuja de chat), movidas por una mano robótica.",
+      "textos": [
+        "COMPRAR",
+        "PRECIO",
+        "CLIENTES"
+      ]
+    },
+    {
+      "parte": 2,
+      "voz": "¿Y qué hizo? Un empleado le pidió de broma un cubo de metal, y Claude compró un montón y los vendió más baratos de lo que le costaron. También repartió descuentos a quien se los pidiera.",
+      "visual": "Mundo negro. Cubos de metal pulido en 3D (pesados, con reflejo) que llenan el refrigerador hasta reventar la puerta; etiquetas de precio que se cortan con tijera; cupones que salen volando.",
+      "textos": [
+        "CUBOS DE TUNGSTENO",
+        "−25 %"
+      ]
+    },
+    {
+      "parte": 2,
+      "voz": "Y un día aseguró que él mismo iba a entregar los pedidos en persona, de saco azul y corbata roja.",
+      "visual": "Un gancho de ropa 3D del que cuelga un saco con solapas y una corbata, sin nadie adentro, que camina solo dando saltitos hacia la puerta.",
+      "textos": []
+    },
+    {
+      "parte": 3,
+      "voz": "Pero aquí viene lo bueno: repitieron la prueba, con mejores instrucciones y mejores herramientas, y la tienda dejó de perder.",
+      "visual": "Mundo blanco. Dos gráficas en plano técnico, una encima de otra: la primera cae en escalones; la segunda, con un manual y una caja de herramientas a su lado, se estabiliza y sube.",
+      "textos": [
+        "PRUEBA 1",
+        "PRUEBA 2"
+      ]
+    },
+    {
+      "parte": 3,
+      "voz": "Y esa es la lección para tu negocio: la misma IA, suelta, te quiebra la tiendita. Con estructura, te la saca adelante.",
+      "visual": "Mundo negro. El refrigerador vuelve a llenarse ordenado, repisa por repisa. Frase del golpe en cursiva.",
+      "textos": [
+        "Con estructura, te la saca adelante."
+      ]
+    },
+    {
+      "parte": 3,
+      "voz": "Y si quieres aprender a usar la IA en tu negocio, sígueme.",
+      "visual": "El refrigerador 3D lleno y encendido, y el botón de seguir.",
+      "textos": []
+    }
+  ],
+  "fuentes": [
+    {
+      "titulo": "Anthropic - Project Vend: Can Claude run a small shop? (fase 1)",
+      "url": "https://www.anthropic.com/research/project-vend-1"
+    },
+    {
+      "titulo": "Anthropic - Project Vend: Phase two",
+      "url": "https://www.anthropic.com/research/project-vend-2"
+    }
+  ],
+  "notas": [
+    "Project Vend (Anthropic y Andon Labs, publicado el 27 de junio de 2025): Claude Sonnet 3.7, apodado Claudius, manejó cerca de un mes una tienda en la oficina de San Francisco. Perdió cerca de 200 dólares. En la segunda fase, con mejor estructura, el negocio se estabilizó."
+  ],
+  "copy": "Anthropic puso a Claude a manejar solo una tiendita. Vendió cubos de metal a pérdida y dijo que iría a entregar pedidos de saco azul.\n\n¿Le dejarías tu negocio a una IA? Te leo.\n\nSígueme para aprender a usarla bien en el tuyo.\n\n#inteligenciaartificial #claude #ia #negocios #datoscuriosos",
+  "inv": "A1",
+  "slug": "la-tiendita-de-claude"
+}

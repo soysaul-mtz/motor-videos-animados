@@ -1,0 +1,8 @@
+{
+  "name": "motor-videos-animados",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Videos verticales animados por código (blanco y negro, 3D, voz y efectos) para atraer seguidores.",
+  "dependencies": { "puppeteer-core": "^24.0.0" }
+}

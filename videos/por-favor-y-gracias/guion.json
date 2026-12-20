@@ -1,0 +1,75 @@
+{
+  "titulo": "Decir gracias cuesta millones",
+  "serie": "Cómo funciona la IA",
+  "pantallas": [
+    {
+      "id": "gancho",
+      "voz": "Decirle por favor y gracias a ChatGPT cuesta decenas de millones de dólares, y no lo digo yo, lo dijo Sam Altman, el director de OpenAI."
+    },
+    {
+      "id": "pregunta",
+      "voz": "¿Y por qué cuesta tanto, si son dos palabras?"
+    },
+    {
+      "id": "tokens",
+      "voz": "Porque ChatGPT no lee palabras, lee pedacitos, y cada pedacito pone a trabajar computadoras que gastan luz."
+    },
+    {
+      "id": "horno",
+      "voz": "Un solo mensaje gasta lo que un horno prendido un segundo. Suena a nada, pero son dos mil quinientos millones de mensajes al día."
+    },
+    {
+      "id": "cita",
+      "voz": "¿Y sabes qué contestó cuando le preguntaron cuánto pierde por eso? Que es dinero bien gastado, porque nunca se sabe."
+    },
+    {
+      "id": "filtro",
+      "voz": "Y aquí está lo que casi nadie ve: lo caro no es el gracias. Lo caro es cuando tu equipo le pide hazme un post, sale algo genérico, y se lo vuelven a pedir cinco veces."
+    },
+    {
+      "id": "noimporta",
+      "voz": "No importa si es para tu contenido, para tus clientes o para tu negocio, cada vuelta es tiempo que nadie te regresa."
+    },
+    {
+      "id": "golpe",
+      "voz": "Ser amable con la IA no sale caro. No saber pedirle, sí."
+    },
+    {
+      "id": "cierre",
+      "voz": "Así que síguele diciendo gracias, y si quieres aprender a usar la IA en tu negocio, sígueme."
+    }
+  ],
+  "sfx_pico_db": -16,
+  "archivo": "por-favor-y-gracias.mp4",
+  "voz": {
+    "nombre": "JARVIS MX · Ágil (más grave)",
+    "voice_id": "WSzfGuMdlfyh0sd4viXV",
+    "modelo": "eleven_v3",
+    "ajustes": {
+      "stability": 0.5
+    },
+    "tono": 0.905
+  },
+  "musica_inicio": 29.0,
+  "orden": 1,
+  "dia": 1,
+  "portada": [
+    "Decir gracias",
+    "cuesta millones."
+  ],
+  "que_busca": "Embudo: lo caro no es el gracias, es no saber pedirle a la IA",
+  "fuentes": [
+    {
+      "titulo": "TechRadar: decir «por favor» y «gracias» a ChatGPT cuesta decenas de millones (Sam Altman)",
+      "url": "https://www.techradar.com/computing/artificial-intelligence/chatgpt-spends-tens-of-millions-of-dollars-on-people-playing-please-and-thank-you-but-sam-altman-says-its-worth-it"
+    },
+    {
+      "titulo": "Sam Altman, «The Gentle Singularity» (0.34 Wh por consulta)",
+      "url": "https://simonwillison.net/2025/Jun/10/sam-altman/"
+    }
+  ],
+  "notas": [
+    "Sam Altman (abril de 2025): «tens of millions of dollars well spent — you never know». 0.34 Wh por consulta, «lo que un horno en poco más de un segundo» (junio de 2025). 2,500 millones de mensajes al día (julio de 2025)."
+  ],
+  "copy": "Decirle «por favor» y «gracias» a ChatGPT le cuesta decenas de millones de dólares a OpenAI. Lo dijo su director.\n\n¿Tú le das las gracias a la IA? Te leo.\n\nSígueme para aprender a usarla en tu negocio.\n\n#inteligenciaartificial #chatgpt #ia #negocios #datoscuriosos"
+}

@@ -1,0 +1,17 @@
+# lo que deja el instalador
+.venv/
+herramientas/
+node_modules/
+# lo de cada persona
+config/
+musica/*
+!musica/LEEME.txt
+# lo que se genera al trabajar
+videos/*/salida/
+videos/*/voz/voz_final.wav
+videos/*/voz/respuesta_*.json
+sfx/niveles.json
+# basura
+__pycache__/
+*.pyc
+.DS_Store

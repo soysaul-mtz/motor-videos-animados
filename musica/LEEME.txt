@@ -1,0 +1,11 @@
+Aquí va la canción de tus videos, con el nombre exacto:  principal.mp3
+
+No viene incluida porque la música tiene licencia por persona: usa una que tú tengas derecho a publicar
+(tu suscripción de Artlist, Epidemic Sound u otra biblioteca).
+
+Qué buscar: instrumental, misteriosa y con pulso, tipo «dato curioso» o documental de tecnología; sin voz;
+que no suene a música de elevador ni corporativa. El motor la baja sola a -26 LUFS y la agacha cuando habla la voz.
+
+Para que no todos los videos empiecen igual, cada guion puede traer "musica_inicio": el segundo de la canción donde arranca.
+Si un video necesita otra canción, ponla como  videos/<id>/musica.mp3  y esa manda.
+Sin ninguna canción el video sale igual, con voz y efectos.

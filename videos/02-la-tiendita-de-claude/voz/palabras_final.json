@@ -1,0 +1,956 @@
+[
+{
+"texto": "Le",
+"inicio": 0.0,
+"fin": 0.077,
+"pantalla": 0
+},
+{
+"texto": "dieron",
+"inicio": 0.115,
+"fin": 0.308,
+"pantalla": 0
+},
+{
+"texto": "una",
+"inicio": 0.346,
+"fin": 0.462,
+"pantalla": 0
+},
+{
+"texto": "tiendita",
+"inicio": 0.512,
+"fin": 0.923,
+"pantalla": 0
+},
+{
+"texto": "a",
+"inicio": 0.962,
+"fin": 1.0,
+"pantalla": 0
+},
+{
+"texto": "Claude",
+"inicio": 1.026,
+"fin": 1.308,
+"pantalla": 0
+},
+{
+"texto": "para",
+"inicio": 1.338,
+"fin": 1.462,
+"pantalla": 0
+},
+{
+"texto": "que",
+"inicio": 1.481,
+"fin": 1.538,
+"pantalla": 0
+},
+{
+"texto": "la",
+"inicio": 1.589,
+"fin": 1.692,
+"pantalla": 0
+},
+{
+"texto": "manejara",
+"inicio": 1.731,
+"fin": 2.077,
+"pantalla": 0
+},
+{
+"texto": "él",
+"inicio": 2.128,
+"fin": 2.231,
+"pantalla": 0
+},
+{
+"texto": "solo.",
+"inicio": 2.292,
+"fin": 2.731,
+"pantalla": 0
+},
+{
+"texto": "Y",
+"inicio": 2.827,
+"fin": 2.923,
+"pantalla": 0
+},
+{
+"texto": "la",
+"inicio": 2.949,
+"fin": 3.0,
+"pantalla": 0
+},
+{
+"texto": "dejó",
+"inicio": 3.058,
+"fin": 3.308,
+"pantalla": 0
+},
+{
+"texto": "en",
+"inicio": 3.334,
+"fin": 3.385,
+"pantalla": 0
+},
+{
+"texto": "números",
+"inicio": 3.433,
+"fin": 3.769,
+"pantalla": 0
+},
+{
+"texto": "rojos.",
+"inicio": 3.82,
+"fin": 4.423,
+"pantalla": 0
+},
+{
+"texto": "No",
+"inicio": 4.487,
+"fin": 4.615,
+"pantalla": 1
+},
+{
+"texto": "es",
+"inicio": 4.641,
+"fin": 4.692,
+"pantalla": 1
+},
+{
+"texto": "broma:",
+"inicio": 4.731,
+"fin": 5.078,
+"pantalla": 1
+},
+{
+"texto": "lo",
+"inicio": 5.257,
+"fin": 5.615,
+"pantalla": 1
+},
+{
+"texto": "hizo",
+"inicio": 5.662,
+"fin": 5.846,
+"pantalla": 1
+},
+{
+"texto": "Anthropic,",
+"inicio": 5.892,
+"fin": 6.577,
+"pantalla": 1
+},
+{
+"texto": "la",
+"inicio": 6.615,
+"fin": 6.692,
+"pantalla": 1
+},
+{
+"texto": "empresa",
+"inicio": 6.74,
+"fin": 7.077,
+"pantalla": 1
+},
+{
+"texto": "que",
+"inicio": 7.096,
+"fin": 7.154,
+"pantalla": 1
+},
+{
+"texto": "lo",
+"inicio": 7.18,
+"fin": 7.231,
+"pantalla": 1
+},
+{
+"texto": "creó,",
+"inicio": 7.288,
+"fin": 7.731,
+"pantalla": 1
+},
+{
+"texto": "en",
+"inicio": 7.769,
+"fin": 7.846,
+"pantalla": 1
+},
+{
+"texto": "su",
+"inicio": 7.897,
+"fin": 8.0,
+"pantalla": 1
+},
+{
+"texto": "propia",
+"inicio": 8.044,
+"fin": 8.308,
+"pantalla": 1
+},
+{
+"texto": "oficina,",
+"inicio": 8.359,
+"fin": 9.0,
+"pantalla": 1
+},
+{
+"texto": "durante",
+"inicio": 9.029,
+"fin": 9.231,
+"pantalla": 1
+},
+{
+"texto": "un",
+"inicio": 9.257,
+"fin": 9.308,
+"pantalla": 1
+},
+{
+"texto": "mes.",
+"inicio": 9.385,
+"fin": 9.616,
+"pantalla": 1
+},
+{
+"texto": "Claude",
+"inicio": 9.886,
+"fin": 10.642,
+"pantalla": 2
+},
+{
+"texto": "decidía",
+"inicio": 10.674,
+"fin": 10.988,
+"pantalla": 2
+},
+{
+"texto": "qué",
+"inicio": 11.008,
+"fin": 11.065,
+"pantalla": 2
+},
+{
+"texto": "comprar,",
+"inicio": 11.142,
+"fin": 11.758,
+"pantalla": 2
+},
+{
+"texto": "a",
+"inicio": 11.796,
+"fin": 11.835,
+"pantalla": 2
+},
+{
+"texto": "cuánto",
+"inicio": 11.886,
+"fin": 12.142,
+"pantalla": 2
+},
+{
+"texto": "vender,",
+"inicio": 12.181,
+"fin": 12.604,
+"pantalla": 2
+},
+{
+"texto": "y",
+"inicio": 12.642,
+"fin": 12.681,
+"pantalla": 2
+},
+{
+"texto": "le",
+"inicio": 12.707,
+"fin": 12.758,
+"pantalla": 2
+},
+{
+"texto": "contestaba",
+"inicio": 12.806,
+"fin": 13.296,
+"pantalla": 2
+},
+{
+"texto": "a",
+"inicio": 13.335,
+"fin": 13.373,
+"pantalla": 2
+},
+{
+"texto": "los",
+"inicio": 13.392,
+"fin": 13.45,
+"pantalla": 2
+},
+{
+"texto": "clientes.",
+"inicio": 13.51,
+"fin": 13.989,
+"pantalla": 2
+},
+{
+"texto": "¿Y",
+"inicio": 14.181,
+"fin": 14.45,
+"pantalla": 3
+},
+{
+"texto": "qué",
+"inicio": 14.469,
+"fin": 14.527,
+"pantalla": 3
+},
+{
+"texto": "hizo?",
+"inicio": 14.588,
+"fin": 15.142,
+"pantalla": 3
+},
+{
+"texto": "Un",
+"inicio": 15.245,
+"fin": 15.45,
+"pantalla": 3
+},
+{
+"texto": "empleado",
+"inicio": 15.501,
+"fin": 15.912,
+"pantalla": 3
+},
+{
+"texto": "le",
+"inicio": 15.938,
+"fin": 15.988,
+"pantalla": 3
+},
+{
+"texto": "pidió",
+"inicio": 16.027,
+"fin": 16.22,
+"pantalla": 3
+},
+{
+"texto": "de",
+"inicio": 16.27,
+"fin": 16.373,
+"pantalla": 3
+},
+{
+"texto": "broma",
+"inicio": 16.412,
+"fin": 16.681,
+"pantalla": 3
+},
+{
+"texto": "un",
+"inicio": 16.732,
+"fin": 16.835,
+"pantalla": 3
+},
+{
+"texto": "cubo",
+"inicio": 16.892,
+"fin": 17.104,
+"pantalla": 3
+},
+{
+"texto": "de",
+"inicio": 17.116,
+"fin": 17.142,
+"pantalla": 3
+},
+{
+"texto": "metal,",
+"inicio": 17.245,
+"fin": 17.835,
+"pantalla": 3
+},
+{
+"texto": "y",
+"inicio": 17.873,
+"fin": 17.912,
+"pantalla": 3
+},
+{
+"texto": "Claude",
+"inicio": 17.963,
+"fin": 18.219,
+"pantalla": 3
+},
+{
+"texto": "compró",
+"inicio": 18.284,
+"fin": 18.681,
+"pantalla": 3
+},
+{
+"texto": "un",
+"inicio": 18.707,
+"fin": 18.758,
+"pantalla": 3
+},
+{
+"texto": "montón",
+"inicio": 18.835,
+"fin": 19.373,
+"pantalla": 3
+},
+{
+"texto": "y",
+"inicio": 19.45,
+"fin": 19.527,
+"pantalla": 3
+},
+{
+"texto": "los",
+"inicio": 19.565,
+"fin": 19.681,
+"pantalla": 3
+},
+{
+"texto": "vendió",
+"inicio": 19.727,
+"fin": 20.065,
+"pantalla": 3
+},
+{
+"texto": "más",
+"inicio": 20.123,
+"fin": 20.296,
+"pantalla": 3
+},
+{
+"texto": "baratos",
+"inicio": 20.335,
+"fin": 20.681,
+"pantalla": 3
+},
+{
+"texto": "de",
+"inicio": 20.732,
+"fin": 20.835,
+"pantalla": 3
+},
+{
+"texto": "lo",
+"inicio": 20.861,
+"fin": 20.912,
+"pantalla": 3
+},
+{
+"texto": "que",
+"inicio": 20.931,
+"fin": 20.988,
+"pantalla": 3
+},
+{
+"texto": "le",
+"inicio": 21.014,
+"fin": 21.065,
+"pantalla": 3
+},
+{
+"texto": "costaron.",
+"inicio": 21.127,
+"fin": 22.027,
+"pantalla": 3
+},
+{
+"texto": "También",
+"inicio": 22.08,
+"fin": 22.45,
+"pantalla": 3
+},
+{
+"texto": "repartió",
+"inicio": 22.488,
+"fin": 22.835,
+"pantalla": 3
+},
+{
+"texto": "descuentos",
+"inicio": 22.881,
+"fin": 23.296,
+"pantalla": 3
+},
+{
+"texto": "a",
+"inicio": 23.373,
+"fin": 23.45,
+"pantalla": 3
+},
+{
+"texto": "quien",
+"inicio": 23.476,
+"fin": 23.604,
+"pantalla": 3
+},
+{
+"texto": "se",
+"inicio": 23.63,
+"fin": 23.681,
+"pantalla": 3
+},
+{
+"texto": "los",
+"inicio": 23.719,
+"fin": 23.835,
+"pantalla": 3
+},
+{
+"texto": "pidiera.",
+"inicio": 23.873,
+"fin": 24.45,
+"pantalla": 3
+},
+{
+"texto": "Y",
+"inicio": 24.565,
+"fin": 24.681,
+"pantalla": 4
+},
+{
+"texto": "un",
+"inicio": 24.707,
+"fin": 24.758,
+"pantalla": 4
+},
+{
+"texto": "día",
+"inicio": 24.815,
+"fin": 24.988,
+"pantalla": 4
+},
+{
+"texto": "aseguró",
+"inicio": 25.05,
+"fin": 25.45,
+"pantalla": 4
+},
+{
+"texto": "que",
+"inicio": 25.469,
+"fin": 25.527,
+"pantalla": 4
+},
+{
+"texto": "él",
+"inicio": 25.604,
+"fin": 25.758,
+"pantalla": 4
+},
+{
+"texto": "mismo",
+"inicio": 25.835,
+"fin": 26.219,
+"pantalla": 4
+},
+{
+"texto": "iba",
+"inicio": 26.27,
+"fin": 26.424,
+"pantalla": 4
+},
+{
+"texto": "a",
+"inicio": 26.45,
+"fin": 26.476,
+"pantalla": 4
+},
+{
+"texto": "entregar",
+"inicio": 26.488,
+"fin": 26.758,
+"pantalla": 4
+},
+{
+"texto": "los",
+"inicio": 26.796,
+"fin": 26.912,
+"pantalla": 4
+},
+{
+"texto": "pedidos",
+"inicio": 26.969,
+"fin": 27.296,
+"pantalla": 4
+},
+{
+"texto": "en",
+"inicio": 27.322,
+"fin": 27.373,
+"pantalla": 4
+},
+{
+"texto": "persona,",
+"inicio": 27.421,
+"fin": 27.988,
+"pantalla": 4
+},
+{
+"texto": "de",
+"inicio": 28.065,
+"fin": 28.219,
+"pantalla": 4
+},
+{
+"texto": "saco",
+"inicio": 28.277,
+"fin": 28.565,
+"pantalla": 4
+},
+{
+"texto": "azul",
+"inicio": 28.604,
+"fin": 28.912,
+"pantalla": 4
+},
+{
+"texto": "y",
+"inicio": 28.988,
+"fin": 29.065,
+"pantalla": 4
+},
+{
+"texto": "corbata",
+"inicio": 29.104,
+"fin": 29.45,
+"pantalla": 4
+},
+{
+"texto": "roja.",
+"inicio": 29.527,
+"fin": 29.912,
+"pantalla": 4
+},
+{
+"texto": "Pero",
+"inicio": 30.05,
+"fin": 30.604,
+"pantalla": 5
+},
+{
+"texto": "aquí",
+"inicio": 30.65,
+"fin": 30.835,
+"pantalla": 5
+},
+{
+"texto": "viene",
+"inicio": 30.861,
+"fin": 30.988,
+"pantalla": 5
+},
+{
+"texto": "lo",
+"inicio": 31.039,
+"fin": 31.142,
+"pantalla": 5
+},
+{
+"texto": "bueno:",
+"inicio": 31.193,
+"fin": 31.758,
+"pantalla": 5
+},
+{
+"texto": "repitieron",
+"inicio": 31.835,
+"fin": 32.373,
+"pantalla": 5
+},
+{
+"texto": "la",
+"inicio": 32.399,
+"fin": 32.45,
+"pantalla": 5
+},
+{
+"texto": "prueba,",
+"inicio": 32.527,
+"fin": 33.065,
+"pantalla": 5
+},
+{
+"texto": "con",
+"inicio": 33.085,
+"fin": 33.142,
+"pantalla": 5
+},
+{
+"texto": "mejores",
+"inicio": 33.2,
+"fin": 33.604,
+"pantalla": 5
+},
+{
+"texto": "instrucciones",
+"inicio": 33.642,
+"fin": 34.296,
+"pantalla": 5
+},
+{
+"texto": "y",
+"inicio": 34.335,
+"fin": 34.373,
+"pantalla": 5
+},
+{
+"texto": "mejores",
+"inicio": 34.421,
+"fin": 34.758,
+"pantalla": 5
+},
+{
+"texto": "herramientas,",
+"inicio": 34.8,
+"fin": 35.374,
+"pantalla": 5
+},
+{
+"texto": "y",
+"inicio": 35.488,
+"fin": 35.604,
+"pantalla": 5
+},
+{
+"texto": "la",
+"inicio": 35.655,
+"fin": 35.758,
+"pantalla": 5
+},
+{
+"texto": "tienda",
+"inicio": 35.784,
+"fin": 36.142,
+"pantalla": 5
+},
+{
+"texto": "dejó",
+"inicio": 36.2,
+"fin": 36.45,
+"pantalla": 5
+},
+{
+"texto": "de",
+"inicio": 36.476,
+"fin": 36.527,
+"pantalla": 5
+},
+{
+"texto": "perder.",
+"inicio": 36.582,
+"fin": 37.219,
+"pantalla": 5
+},
+{
+"texto": "Y",
+"inicio": 37.373,
+"fin": 37.527,
+"pantalla": 6
+},
+{
+"texto": "esa",
+"inicio": 37.604,
+"fin": 37.835,
+"pantalla": 6
+},
+{
+"texto": "es",
+"inicio": 37.886,
+"fin": 37.988,
+"pantalla": 6
+},
+{
+"texto": "la",
+"inicio": 38.039,
+"fin": 38.142,
+"pantalla": 6
+},
+{
+"texto": "lección",
+"inicio": 38.168,
+"fin": 38.527,
+"pantalla": 6
+},
+{
+"texto": "para",
+"inicio": 38.558,
+"fin": 38.681,
+"pantalla": 6
+},
+{
+"texto": "tu",
+"inicio": 38.707,
+"fin": 38.758,
+"pantalla": 6
+},
+{
+"texto": "negocio:",
+"inicio": 38.815,
+"fin": 39.527,
+"pantalla": 6
+},
+{
+"texto": "la",
+"inicio": 39.63,
+"fin": 39.835,
+"pantalla": 6
+},
+{
+"texto": "misma",
+"inicio": 39.899,
+"fin": 40.219,
+"pantalla": 6
+},
+{
+"texto": "IA,",
+"inicio": 40.322,
+"fin": 40.681,
+"pantalla": 6
+},
+{
+"texto": "suelta,",
+"inicio": 40.732,
+"fin": 41.45,
+"pantalla": 6
+},
+{
+"texto": "te",
+"inicio": 41.476,
+"fin": 41.527,
+"pantalla": 6
+},
+{
+"texto": "quiebra",
+"inicio": 41.553,
+"fin": 41.835,
+"pantalla": 6
+},
+{
+"texto": "la",
+"inicio": 41.861,
+"fin": 41.912,
+"pantalla": 6
+},
+{
+"texto": "tiendita.",
+"inicio": 41.938,
+"fin": 42.642,
+"pantalla": 6
+},
+{
+"texto": "Con",
+"inicio": 42.69,
+"fin": 42.835,
+"pantalla": 6
+},
+{
+"texto": "estructura,",
+"inicio": 42.883,
+"fin": 43.565,
+"pantalla": 6
+},
+{
+"texto": "te",
+"inicio": 43.578,
+"fin": 43.604,
+"pantalla": 6
+},
+{
+"texto": "la",
+"inicio": 43.655,
+"fin": 43.758,
+"pantalla": 6
+},
+{
+"texto": "saca",
+"inicio": 43.815,
+"fin": 44.104,
+"pantalla": 6
+},
+{
+"texto": "adelante.",
+"inicio": 44.127,
+"fin": 44.604,
+"pantalla": 6
+},
+{
+"texto": "Y",
+"inicio": 44.873,
+"fin": 45.181,
+"pantalla": 7
+},
+{
+"texto": "si",
+"inicio": 45.207,
+"fin": 45.258,
+"pantalla": 7
+},
+{
+"texto": "quieres",
+"inicio": 45.296,
+"fin": 45.565,
+"pantalla": 7
+},
+{
+"texto": "aprender",
+"inicio": 45.608,
+"fin": 45.95,
+"pantalla": 7
+},
+{
+"texto": "a",
+"inicio": 46.027,
+"fin": 46.104,
+"pantalla": 7
+},
+{
+"texto": "usar",
+"inicio": 46.135,
+"fin": 46.258,
+"pantalla": 7
+},
+{
+"texto": "la",
+"inicio": 46.309,
+"fin": 46.412,
+"pantalla": 7
+},
+{
+"texto": "IA",
+"inicio": 46.488,
+"fin": 46.642,
+"pantalla": 7
+},
+{
+"texto": "en",
+"inicio": 46.668,
+"fin": 46.719,
+"pantalla": 7
+},
+{
+"texto": "tu",
+"inicio": 46.745,
+"fin": 46.796,
+"pantalla": 7
+},
+{
+"texto": "negocio,",
+"inicio": 46.873,
+"fin": 47.527,
+"pantalla": 7
+},
+{
+"texto": "sígueme.",
+"inicio": 47.565,
+"fin": 48.412,
+"pantalla": 7
+}
+]

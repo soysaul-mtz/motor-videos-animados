@@ -1,0 +1,51 @@
+[
+ {
+  "id": "H1",
+  "tema": "Panoptispy (Northeastern, PETS 2018): las apps de Android no grabaron audio a escondidas, pero algunas grababan la pantalla",
+  "confirmado": true,
+  "dato_gancho": "Investigadores de Northeastern probaron 17,260 apps de Android y no encontraron ni una que mandara audio del micrófono a escondidas, pero sí encontraron apps (como la de comida GoPuff) que grababan en video lo que hacías en pantalla y lo mandaban a un tercero sin avisarte.",
+  "hechos": [
+   "El estudio se llama 'Panoptispy: Characterizing Audio and Video Exfiltration from Android Applications' y salió en Proceedings on Privacy Enhancing Technologies (PETS) 2018, número 4, páginas 33-50; recibido el 28 de febrero de 2018 y aceptado el 16 de junio de 2018 (paper, PETS 2018). La nota de prensa de Northeastern es del 6 de julio de 2018 (Northeastern Global News).",
+   "Autores confirmados en la portada del paper: Elleen Pan (autora principal), Jingjing Ren, Martina Lindorfer (UC Santa Barbara), Christo Wilson y David Choffnes (los demás, de Northeastern University).",
+   "Cuántas apps: 17,260 apps de Android, de cuatro tiendas: Google Play (15,627 apps), AppChina, Mi.com y Anzhi, más 1,000 apps al azar de AndroZoo para completar (paper, sección 5.1). La prensa dice 'más de 17,000' (Northeastern Global News, Gizmodo): cuadra con 17,260.",
+   "Cómo las probaron: primero análisis estático del código de las 17,260 apps; luego, de ese total, corrieron 9,100 apps (53 %) en 10 teléfonos Android reales (Nexus 5, 5X y 6P) usando 'UI/Application Exerciser Monkey', un programa de Google que toca la pantalla al azar: 5,000 eventos por app, 16 minutos como máximo. Grabaron todo el tráfico de red y buscaron archivos de audio, imagen y video en lo que mandaban (paper, secciones 5.2 a 5.4). O sea: sí, las usaba un programa automático, no personas.",
+   "Audio, frase de los autores: 'We did not find any true positive audio files in our extracted dataset, i.e., no apps appeared to exfiltrate audio in our tests' (paper, sección 5.4.1). Choffnes a Gizmodo: 'We didn't see any evidence that people's conversations are being recorded secretly'. Wilson a Northeastern Global News: 'There were no audio leaks at all—not a single app activated the microphone' (Northeastern Global News, 6 de julio de 2018; cita según esa nota).",
+   "Lo que sí encontraron: el paper reporta 21 casos de apps que mandaron imágenes o video por la red durante las pruebas y marca 12 como fugas (inesperadas o sin cifrar) (paper, Tabla 5). Entre los casos inesperados hay capturas de pantalla o video de lo que haces en la app (GoPuff con Appsee, SAHIC con TestFairy, la app de voz Hound) y apps de edición de fotos que suben tus fotos a sus servidores sin avisar (FaceApp, Prisma, Picas, Fotoable y otras).",
+   "Caso GoPuff / Appsee: la app de entrega a domicilio GoPuff arranca la librería Appsee en cuanto la abres; la app graba la pantalla y manda el video a un dominio de Appsee, una empresa de analítica de apps. En lo que vieron, el video incluía el código postal del usuario. Appsee no pide ningún permiso especial ni le avisa al usuario que lo graban; deja al desarrollador la tarea de marcar las pantallas sensibles, y solo 5 de las 33 apps de su muestra que usan Appsee llamaban a la función para marcar algo como sensible (paper, sección 7.1).",
+   "Qué pasó después: los investigadores avisaron a GoPuff, que quitó el SDK de Appsee de sus apps de iOS y Android y actualizó su política de privacidad (paper, nota 2 de la sección 7.1; Northeastern Global News dice que GoPuff cambió sus términos para decir que puede tomar capturas de pantalla). También avisaron al equipo de privacidad de Google, que respondió que 'constantemente monitorea apps y proveedores de analítica' y que 'revisó GoPuff y AppSee y tomó las acciones apropiadas' (paper). No dice cuáles fueron esas acciones.",
+   "Wilson sobre qué se grababa en GoPuff: 'Everything you did in the app: searches you made, things you added to your cart' (Northeastern Global News, 5 de septiembre de 2018). Esa nota también dice que el investigador ve a las dos empresas sin intención maliciosa: los desarrolladores usan estos videos para corregir fallas de la app.",
+   "Segundo caso de pantalla: la app SAHIC (una app de dos conferencias) mandó 45 capturas de pantalla a TestFairy, un servicio para pruebas beta, sin avisar al usuario; de 16 apps que tenían TestFairy, solo esa llamaba a la función de capturas (paper, sección 7.2).",
+   "Por qué entonces los anuncios 'adivinan': lo único que dijeron los investigadores en las fuentes que leí es de Choffnes: 'What people don't seem to understand is that there's a lot of other tracking in daily life that doesn't involve your phone's camera or microphone that give a third party just as comprehensive a view of you' (Gizmodo, cita de la nota). Ninguna de las fuentes que leí le atribuye a los investigadores una lista concreta (ubicación, compras, contactos)."
+  ],
+  "cita": {
+   "original": "We didn't see any evidence that people's conversations are being recorded secretly.",
+   "traduccion": "No vimos ninguna evidencia de que las conversaciones de la gente se estén grabando en secreto.",
+   "quien": "David Choffnes, coautor del estudio de Northeastern (citado en Gizmodo)",
+   "cuando": "2018 (nota de Gizmodo sobre el estudio; la fecha exacta del artículo no la verifiqué)"
+  },
+  "comparacion": "Como si el espía no fuera el micrófono sino el que te mira la pantalla por encima del hombro: no te escucha, pero ve todo lo que tocas y escribes dentro de la app.",
+  "matices": "1) NO se puede decir 'se demostró que tu celular no te escucha'. Lo que se puede decir: en las pruebas de esos investigadores, con 9,100 apps que sí corrieron, ninguna mandó audio. Los autores listan sus propios límites: la prueba fue con un programa que toca al azar (no personas), sin crear cuentas ni contraseñas (se pierden apps que piden login); no detectan audio que la app convierta en texto en el teléfono antes de mandarlo (el propio paper observa que las apps de voz Hound y Robin transcribían en el teléfono y subían solo el texto), ni audio ofuscado o cifrado dentro de la app; y los autores escriben que que hayan encontrado poco 'could also indicate that our analysis missed other cases of media leaks'. Gizmodo dice además que los investigadores no se sentían cómodos diciendo que los teléfonos nunca escuchan. 2) Fue solo Android, en 2018, con Android 4.4 a 6; no probaron iPhone (la nota de Northeastern dice que no hay razón para creer que otros sistemas sean menos vulnerables, pero eso es opinión de Wilson y Choffnes, no un resultado medido). Son datos de 2018: no reflejan necesariamente las apps de hoy. 3) 'Hay apps que graban tu pantalla' es válido pero no sobregeneralizar: de 33 apps de su muestra con Appsee, el video de pantalla se observó saliendo de la app GoPuff; el análisis de código solo dice cuáles podrían hacerlo. No cuentes 'miles de apps te graban'. El número de fugas es 12 de 21 casos según el pie de la Tabla 5, pero el texto del paper habla de 'nueve' casos en negrita y 'cinco' sin cifrar; los números del paper no son del todo consistentes entre texto y tabla: conviene decir 'una docena' o 'varias'. 4) Sobre el 'por qué adivinan': esa respuesta no está en el paper (el estudio no la investiga). Lo único atribuible a los investigadores es la frase de Choffnes sobre 'otros rastreos en la vida diaria'. La explicación de Gizmodo (la autora es Kashmir Hill) de que los anunciantes saben de qué hablas porque otras personas como tú hablan y compran lo mismo es de la autora, no de los investigadores; las listas de ubicación, compras y contactos tampoco las dijeron ellos en lo que leí. Si el video las menciona, hay que atribuirlas a otra fuente. 5) Google: dijo que 'tomó las acciones apropiadas', sin detallarlas; no se puede afirmar que sacó a Appsee o a GoPuff de Google Play. GoPuff sí quitó Appsee por sí mismo. En Gizmodo, Google dijo que parte de los servicios de Appsee 'may put some developers at risk of violating Play policy'. 6) La cifra de la nota de Northeastern 'unas 9,000 de las 17,000 apps podían tomar capturas' difiere de lo que dice el paper (9,100 se probaron; la proporción que pide permisos varía por tienda); y Gizmodo dice 'más de 9,000 tenían permiso de cámara o micrófono'. Usar las cifras del paper (17,260 y 9,100). 7) No pude abrir la página oficial de Northeastern del estudio en khoury.northeastern.edu (404); leí el paper en el PDF de PETS en petsymposium.org.",
+  "fuentes": [
+   {
+    "titulo": "PETS 2018 - Panoptispy: Characterizing Audio and Video Exfiltration from Android Applications (PDF del paper, leído completo)",
+    "url": "https://petsymposium.org/2018/files/papers/issue4/popets-2018-0030.pdf"
+   },
+   {
+    "titulo": "Northeastern Global News - Is your smartphone spying on you? (6 de julio de 2018)",
+    "url": "https://news.northeastern.edu/2018/07/06/is-your-smartphone-spying-on-you/"
+   },
+   {
+    "titulo": "Northeastern Global News - Are your apps spying on you? It depends (5 de septiembre de 2018)",
+    "url": "https://news.northeastern.edu/2018/09/05/are-your-apps-spying-on-you-it-depends/"
+   },
+   {
+    "titulo": "Gizmodo (Kashmir Hill) - These academics spent the last year testing whether your phone is secretly listening to you",
+    "url": "https://gizmodo.com/these-academics-spent-the-last-year-testing-whether-your-phone-is-secretly-listening-to-you-1826961188"
+   },
+   {
+    "titulo": "TechTarget - Researchers discover Android apps spying on users' screens",
+    "url": "https://www.techtarget.com/searchsecurity/news/252444355/Researchers-discover-Android-apps-spying-on-users-screens"
+   }
+  ]
+ }
+]
